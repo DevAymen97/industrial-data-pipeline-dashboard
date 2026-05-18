@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+logs/*.log
+data/raw/*.csv
+data/processed/*.csv
+data/exports/*.csv
+data/exports/sql_results/*.csv
+data/reports/*.txt
